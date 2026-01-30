@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Mon année cinéma</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  
+</head>
+
+<body>
+
+  <header class="hero">
+    <h1>LE CINÉMA EN 2025</h1>
+    <p>
+      J'ai eu l'occasion de voir une trentaine de films au cinéma en 2025, et voici mes 5 longs-métrages préférés de l'année !
+    </p>
+  </header>
+
+  <main id="timeline">
+    <!-- Sections générées par JavaScript -->
+  </main>
+
+  <!-- PRÉVISUALISATION DU FILM -->
+<section id="previewContainer" style="display:none;">
+  <div class="preview-wrapper">
+    <article class="film-section">
+      <h2 id="previewTitle"></h2>
+
+      <div class="film-content">
+        <img id="previewImage" src="" alt="">
+
+        <div class="film-text">
+          <strong>Description du film :</strong>
+          <p id="previewDescription"></p>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+
+ <section id="contribute">
+  <h2>Ajouter un film</h2>
+  <p style="text-align:center;">
+    Remplissez le formulaire pour prévisualiser un film avant publication
+  </p>
+
+
+  <form id="filmForm">
+    <label>
+      Titre du film
+      <input type="text" id="title" required>
+    </label>
+
+    <label>
+      URL de l’image
+      <input type="url" id="image" required>
+    </label>
+
+    <label>
+      Description
+      <textarea id="description" required></textarea>
+    </label>
+
+    <button type="submit">Prévisualiser</button>
+  </form>
+
+  <footer>
+    <button id="openLegal">Mentions légales</button>
+  </footer>
+
+  <div id="legalModal" class="modal">
+    <div class="modal-box">
+      <span id="closeLegal">&times;</span>
+      <h2>Mentions légales</h2>
+      <p>Ce site est un projet personnel réalisé dans un cadre pédagogique.
+Il n’a aucune vocation commerciale. <br><br>
+Les affiches de films présentées sur ce site proviennent du site AlloCiné et restent la propriété exclusive de leurs ayants droit respectifs.
+Ce site n’est ni affilié, ni partenaire d’AlloCiné.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

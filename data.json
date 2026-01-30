@@ -1,0 +1,62 @@
+[
+    {
+        "id": "avatar",
+        "title": "Avatar : De Feu et de Cendre",
+        "color": "#ff6a00",
+        "entries": "6 663 525 entrées en France (en cours de diffusion)",
+        "why": "Sur Pandora, Jake Sully et Neytiri font face à une nouvelle menace issue d’un clan Na’vi lié au feu. Alors que l’équilibre fragile de la planète est menacé, les tensions entre les peuples s’intensifient. La survie de Pandora dépend de choix difficiles et de nouvelles alliances. Entre conflit, héritage et sacrifice, la lutte pour la préservation de ce monde atteint un nouveau sommet. La famille en deuil va devoir affronter l'ennemie une nouvelle fois ",
+        "anecdote": "Le titre Feu et Cendre symbolise la destruction et ses conséquences. Il introduit une nouvelle tribu de Na’Vi , les Ash, vivant dans des environnements volcaniques, plus agressifs et plus guerriers. James Cameron explorera ainsi des thèmes sombres comme la haine, le deuil et la renaissance.",
+        "small": "images/poster-avatar.webp",
+        "large": "images/poster-avatar.webp",
+        "source": "https://www.allocine.fr/video/player_gen_cmedia=20627042&cfilm=187247.html",
+        "credit": "© 20th Century Studios"
+    },
+    {
+        "id": "demonslayer",
+        "title": "Demon Slayer : La forteresse infinie",
+        "color": "#b71c1c",
+        "why": "Tanjiro et les pourfendeurs de démons sont entraînés dans la mystérieuse Forteresse Infinie. Face aux démons les plus puissants, chaque combat devient une question de survie. Les liens entre les personnages sont mis à rude épreuve dans une succession d’affrontements intenses. La frontière entre espoir et désespoir s’amincit à mesure que le combat final approche.",
+        "anecdote": "Le film à réalisé le meilleur démarrage de tous les temps pour un film japonais en France. Plus d'un million d'entrée ont été réalisé en l'espace d'une semaine seulement. Au Japon, le film est devenu le deuxième plus grand succès de l'histoire et à dépassé les 26 millions d'entrées.",
+        "entries": "1 759 440 entrées en France",
+        "small": "images/poster-demon-slayer.webp",
+        "large": "images/poster-demon-slayer.webp",
+        "source": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000006302.html",
+        "credit": "© Ufotable / Crunchyroll"
+    },
+    {
+        "id": "sinners",
+        "title": "Sinners",
+        "color": "#3e4a61",
+        "why": "Alors qu’ils cherchent à s’affranchir d’un lourd passé, deux frères jumeaux reviennent dans leur ville natale pour repartir à zéro. Mais ils comprennent qu’une puissance maléfique bien plus redoutable guette leur retour avec impatience… « À force de danser avec le diable, un beau jour, il viendra te chercher chez toi. »",
+        "anecdote": "Sinners a été tourné à l’aide de caméras IMAX, les caméras à plus haute résolution disponibles sur le marché à l’heure actuelle et qui offrent près de dix fois la résolution d’une image 35 mm classique. Le film comprend des scènes tournées en format 1,90 :1 ou 1,43 :1, permettant d’obtenir une image plus grande qu’avec n’importe quel autre format.",
+        "entries": "1 085 858 entrées en France",
+        "small": "images/poster-sinners.webp",
+        "large": "images/poster-sinners.webp",
+        "source": "https://www.allocine.fr/film/fichefilm_gen_cfilm=326355.html",
+        "credit": "© Warner Bros."
+    },
+    {
+        "id": "la-venue-de-lavenir",
+        "title": "La venue de l’avenir",
+        "color": "#d84315",
+        "why": "Une famille apprend qu’elle va hériter d’une maison abandonnée depuis des années. Quatre cousins sont chargés d’en faire l’état des lieux et y découvrent des trésors inattendus. Leurs découvertes les mènent sur les traces d’Adèle, une jeune femme ayant quitté la Normandie en 1895. Un dialogue s’installe entre deux époques marquées par de profonds bouleversements culturels.",
+        "anecdote": "Le personnage de Guy incarne une critique vive du progrès. Klapisch reconnaît que ce va-et-vient entre 1895 et 2025 est une manière de questionner notre rapport au progrès, en montrant ce qu’on a gagné (eau chaude, électricité, internet), mais aussi ce qu’on a perdu (poésie des paysages, lenteur, authenticité).",
+        "entries": "911 838 entrées en France",
+        "small": "images/poster-la-venue-de-l'avenir.webp",
+        "large": "images/poster-la-venue-de-l'avenir.webp",
+        "source": "https://www.allocine.fr/film/fichefilm_gen_cfilm=326174.html",
+        "credit": "© StudioCanal"
+    },
+    {
+        "id": "mission-impossible",
+        "title": "Mission: Impossible – The Final Reckoning",
+        "color": "#b71c1c",
+        "why": "Après avoir échappé de justesse à une catastrophe ferroviaire, l'agent Ethan Hunt découvre que L'Entité, une intelligence artificielle renégate, est dissimulée à bord d'un ancien sous-marin russe. Accompagné de son équipe de l'IMF, il doit localiser et neutraliser cette menace avant qu'elle ne tombe entre de mauvaises mains.",
+        "anecdote": "Dans une scène impressionnante, on peut voir Tom Cruise suspendu de manière précaire à l’aile d’un biplan Boeing Stearman des années 1930, fonçant à travers l’espace aérien en Afrique du Sud (où la séquence a été tournée, à 3 000 mètres d’altitude).",
+        "entries": "2 498 716 entrées en France",
+        "small": "images/poster-mission-impossible.webp",
+        "large": "images/poster-mission-impossible.webp",
+        "source": "https://www.allocine.fr/film/fichefilm_gen_cfilm=270936.html",
+        "credit": "© Paramount Pictures / Skydance"
+    }
+]
